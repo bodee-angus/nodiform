@@ -12,7 +12,7 @@ Try the **Ring lattice** example to see a group of points form connections aroun
 
 ## What I worked on
 
-I designed the rule editor, experiment controls, and preview and recording workflow, and guided implementation of the Linux app. I published the AppImage with [editable examples](examples/) and a [guide to writing rules](docs/rules.md).
+I designed the rule editor, the experiment controls, and how users preview and record simulations. I used AI coding tools to help build and refine the Linux app. I published the AppImage with [editable examples](examples/) and a [guide to writing rules](docs/rules.md).
 
 The app uses Rust and egui for the desktop interface, a JavaScript runtime for rules, wgpu for the simulation and rendering, and FFmpeg for video. A rule produces a timed sequence of changes to the graph. The app plays that sequence in the preview and uses the same timeline to record video.
 
